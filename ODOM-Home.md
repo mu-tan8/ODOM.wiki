@@ -37,33 +37,59 @@
 
 以上をまとめると、ODOMオブジェクトは以下の様に記される。
 
-`object = {`
- `elements:[`
-  `{`
-   `tagName:'兄要素',`
-   `elements:[`
-    `{`
-     `tagName:'兄の子要素',`
-     `text:'文字列文章'`
-    `}`
-   `]`
-  `},`
-  `{`
-   `tagName:'弟要素',`
-   `elements:[`
-    `{`
-      `tagName:'弟の子要素',`
-      `elements:[`
-       `{`
-        `tagName:'弟の孫要素'`
-       `}`
-      `],`
-      `attributes:{'属性１':'１の値','属性２':'２の値'}`
-    `}`
-   `]`
-  `}`
-`]`
-`};`
+object = {
+
+ elements:[
+
+  {
+
+   tagName:'兄要素',
+
+   elements:[
+
+    {
+
+     tagName:'兄の子要素',
+
+     text:'文字列文章'
+
+    }
+
+   ]
+
+  },
+
+  {
+
+   tagName:'弟要素',
+
+   elements:[
+
+    {
+
+      tagName:'弟の子要素',
+
+      elements:[
+
+       {
+
+        tagName:'弟の孫要素'
+
+       }
+
+      ],
+
+      attributes:{'属性１':'１の値','属性２':'２の値'}
+
+    }
+
+   ]
+
+  }
+
+]
+
+};
 
 
 ## 使い方
