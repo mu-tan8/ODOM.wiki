@@ -1,4 +1,20 @@
-# ODOM仕様書
+# ODOM仕様書 [ODOM (Object to DOM) formula]
+
+
+
+ ODOMとは、特有の記法に沿って創られたObject構造体から
+
+ DOM(Document Object Model)を生成するライブラリである。
+
+ 平易すると、HTMLの構造を模したツリーオブジェクトから
+
+ HTMLノードツリーを生成するものである。
+
+
+
+ 類似したものにJXON等があるが、ODOMとは記法の点で異なる。
+
+
 
 ## ODOM記法
 
